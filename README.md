@@ -61,7 +61,7 @@ All models were trained and evaluated using a **70% Train / 15% Validation / 15%
 ---
 
 ## 🚀 How to Run Locally
-    git clone https://github.com/kalyanmoy1284/Skin-Cancer-Detection-System.git
+    git clone https://github.com/kalyan1284/Skin-Cancer-Detection-System.git
     cd Skin-Cancer-Detection-System
     pip install -r requirements.txt
     streamlit run app.py
