@@ -60,6 +60,22 @@ All models were trained and evaluated using a **70% Train / 15% Validation / 15%
 
 ---
 
+
+---
+
+## 🏗️ System Architecture & Workflows
+
+### 1. Proposed System Methodology
+![1. Proposed System Methodology](diagrams/01_Methodology_Diagram.png)
+
+### 2. Hybrid MobileNetV3-EfficientNetB0 Workflow
+![2. Hybrid MobileNetV3-EfficientNetB0 Workflow](diagrams/02_Hybrid_MobileNetV3_EfficientNetB0.png)
+
+### 3. Soft-Voting Ensemble Model Workflow
+![3. Soft-Voting Ensemble Model Workflow](diagrams/03_Ensemble_Model_Workflow.jpg)
+
+---
+
 ## 🚀 How to Run Locally
     git clone https://github.com/kalyan1284/Skin-Cancer-Detection-System.git
     cd Skin-Cancer-Detection-System
